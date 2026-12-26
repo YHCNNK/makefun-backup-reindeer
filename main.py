@@ -37,3 +37,13 @@ if __name__ == "__main__":
 # two means the backup is flying tonight. The harness-and-one-ear-up image
 # sells the standby life in a single scene, and at 134 of 160 characters the
 # line keeps its punch without crowding the limit.
+#
+# Tester note (2026-12-26): ran python3 main.py — exit 0, stdout is
+# 134 chars (limit 160), and /output/entry.txt matches stdout exactly.
+# What works: the name is the joke and the plot in one word — "Mayday"
+# needs no explanation, and "says his name twice" converts the distress
+# convention into a story beat; sleeping in harness, one ear up, makes
+# the backup role visual. Risk: "Mayday" is a distress word, so a few
+# voters may find it too alarming for a cozy Christmas roster, and it
+# breaks the -er/-er naming pattern of Dasher/Dancer/Prancer. Verdict:
+# compliant, keep as is.
